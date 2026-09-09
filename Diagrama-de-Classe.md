@@ -1,1 +1,1 @@
-<img width="1237" height="775" alt="Imagem Dclasse" src="https://github.com/user-attachments/assets/0a3988f6-d8ee-4f60-a669-d18572f205a1" />
+<img width="1331" height="786" alt="image" src="https://github.com/user-attachments/assets/8f88c009-ac91-43e0-867f-7056320ef443" />
