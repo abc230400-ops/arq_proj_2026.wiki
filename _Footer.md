@@ -8,3 +8,9 @@ O Trokr é um sistema de trocas entre usuários. Um usuário cadastra itens e fa
 - Diagrama de Estado - Proposta
 - Diagrama de Estado - Contra Proposta
 - Diagrama de Sequência
+
+**## Diagrama de classes 2.0**
+- Classe principal do sistema
+- State Pattern
+- Strategy + Factory
+- Notificação
