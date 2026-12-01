@@ -1,0 +1,15 @@
+Aqui estão as classes do Trokr: o usuário cadastra itens e faz propostas em cima deles
+
+<img width="3410" height="1619" alt="01-classes" src="https://github.com/user-attachments/assets/05ccf29d-a2a9-47e6-b53e-67f24ce5a3fd" />
+
+State Pattern: Aqui é como a proposta muda de estado, e cada estado é uma classe que sabe o que pode fazer.
+
+<img width="4173" height="626" alt="02-state" src="https://github.com/user-attachments/assets/ecdc9921-d424-4e37-9f2e-801f433c241c" />
+
+Strategy e Factory: Aqui os créditos mudam por categoria e o item é criado pela fábrica certa.
+
+<img width="2836" height="945" alt="03-strategy-factory" src="https://github.com/user-attachments/assets/efabaca0-bd97-4060-8260-a0fff538eedf" />
+
+Notificação: Aqui o sistema avisa os usuários no fim da troca, tentando de novo (retry) e parando se o serviço cair (disjuntor).
+
+<img width="2357" height="1276" alt="04-notificacao" src="https://github.com/user-attachments/assets/91765628-2f1e-43be-9f89-9b7db2cb9eba" />
